@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T15:03:29.527724+07:00",
+  "generated_at": "2026-12-22T01:22:45.014703+07:00",
   "properties_count": 12,
   "properties": [
     {
       "property_id": "prop_01",
       "property_name": "Property 01",
-      "last_updated": "2026-12-21T15:03:29.517242+07:00",
+      "last_updated": "2026-12-22T01:22:45.008673+07:00",
       "total_upcoming_reservations": 2,
       "next_checkin": "2026-12-27",
       "monthly_data": [
@@ -82,7 +82,7 @@
     {
       "property_id": "prop_02",
       "property_name": "Property 02",
-      "last_updated": "2026-12-21T15:03:29.518154+07:00",
+      "last_updated": "2026-12-22T01:22:45.009205+07:00",
       "total_upcoming_reservations": 1,
       "next_checkin": null,
       "monthly_data": [
@@ -159,7 +159,7 @@
     {
       "property_id": "prop_03",
       "property_name": "Property 03",
-      "last_updated": "2026-12-21T15:03:29.519554+07:00",
+      "last_updated": "2026-12-22T01:22:45.009889+07:00",
       "total_upcoming_reservations": 2,
       "next_checkin": "2027-01-25",
       "monthly_data": [
@@ -236,7 +236,7 @@
     {
       "property_id": "prop_04",
       "property_name": "Property 04",
-      "last_updated": "2026-12-21T15:03:29.520662+07:00",
+      "last_updated": "2026-12-22T01:22:45.010612+07:00",
       "total_upcoming_reservations": 2,
       "next_checkin": "2027-01-05",
       "monthly_data": [
@@ -313,7 +313,7 @@
     {
       "property_id": "prop_05",
       "property_name": "Property 05",
-      "last_updated": "2026-12-21T15:03:29.521798+07:00",
+      "last_updated": "2026-12-22T01:22:45.011104+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -323,10 +323,10 @@
           "month_name": "December 2026",
           "total_days": 11,
           "reserved_days": 0,
-          "blocked_days": 6,
-          "available_days": 5,
+          "blocked_days": 5,
+          "available_days": 6,
           "occupancy_rate": 0.0,
-          "occupancy_rate_with_blocked": 54.5
+          "occupancy_rate_with_blocked": 45.5
         },
         {
           "year": 2027,
@@ -390,7 +390,7 @@
     {
       "property_id": "prop_06",
       "property_name": "Property 06",
-      "last_updated": "2026-12-21T15:03:29.522952+07:00",
+      "last_updated": "2026-12-22T01:22:45.011586+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -400,10 +400,10 @@
           "month_name": "December 2026",
           "total_days": 11,
           "reserved_days": 0,
-          "blocked_days": 10,
-          "available_days": 1,
+          "blocked_days": 9,
+          "available_days": 2,
           "occupancy_rate": 0.0,
-          "occupancy_rate_with_blocked": 90.9
+          "occupancy_rate_with_blocked": 81.8
         },
         {
           "year": 2027,
@@ -467,7 +467,7 @@
     {
       "property_id": "prop_07",
       "property_name": "Property 07",
-      "last_updated": "2026-12-21T15:03:29.523924+07:00",
+      "last_updated": "2026-12-22T01:22:45.012218+07:00",
       "total_upcoming_reservations": 1,
       "next_checkin": "2026-12-25",
       "monthly_data": [
@@ -544,7 +544,7 @@
     {
       "property_id": "prop_08",
       "property_name": "Property 08",
-      "last_updated": "2026-12-21T15:03:29.524650+07:00",
+      "last_updated": "2026-12-22T01:22:45.012687+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -621,7 +621,7 @@
     {
       "property_id": "prop_09",
       "property_name": "Property 09",
-      "last_updated": "2026-12-21T15:03:29.525405+07:00",
+      "last_updated": "2026-12-22T01:22:45.013183+07:00",
       "total_upcoming_reservations": 1,
       "next_checkin": "2026-12-28",
       "monthly_data": [
@@ -698,7 +698,7 @@
     {
       "property_id": "prop_10",
       "property_name": "Property 10",
-      "last_updated": "2026-12-21T15:03:29.526123+07:00",
+      "last_updated": "2026-12-22T01:22:45.013639+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -775,7 +775,7 @@
     {
       "property_id": "prop_11",
       "property_name": "Property 11",
-      "last_updated": "2026-12-21T15:03:29.526811+07:00",
+      "last_updated": "2026-12-22T01:22:45.014104+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -852,7 +852,7 @@
     {
       "property_id": "prop_12",
       "property_name": "Property 12",
-      "last_updated": "2026-12-21T15:03:29.527504+07:00",
+      "last_updated": "2026-12-22T01:22:45.014554+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
