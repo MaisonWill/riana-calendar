@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T07:00:34.841150+07:00",
+  "generated_at": "2026-12-30T12:32:39.900489+07:00",
   "properties_count": 12,
   "properties": [
     {
       "property_id": "prop_01",
       "property_name": "Property 01",
-      "last_updated": "2026-12-30T07:00:34.834734+07:00",
+      "last_updated": "2026-12-30T12:32:39.890401+07:00",
       "total_upcoming_reservations": 3,
       "next_checkin": "2027-02-05",
       "monthly_data": [
@@ -82,7 +82,7 @@
     {
       "property_id": "prop_02",
       "property_name": "Property 02",
-      "last_updated": "2026-12-30T07:00:34.835412+07:00",
+      "last_updated": "2026-12-30T12:32:39.891359+07:00",
       "total_upcoming_reservations": 1,
       "next_checkin": null,
       "monthly_data": [
@@ -159,7 +159,7 @@
     {
       "property_id": "prop_03",
       "property_name": "Property 03",
-      "last_updated": "2026-12-30T07:00:34.836215+07:00",
+      "last_updated": "2026-12-30T12:32:39.892593+07:00",
       "total_upcoming_reservations": 2,
       "next_checkin": "2027-01-25",
       "monthly_data": [
@@ -236,7 +236,7 @@
     {
       "property_id": "prop_04",
       "property_name": "Property 04",
-      "last_updated": "2026-12-30T07:00:34.836901+07:00",
+      "last_updated": "2026-12-30T12:32:39.893702+07:00",
       "total_upcoming_reservations": 2,
       "next_checkin": "2027-01-05",
       "monthly_data": [
@@ -313,7 +313,7 @@
     {
       "property_id": "prop_05",
       "property_name": "Property 05",
-      "last_updated": "2026-12-30T07:00:34.837509+07:00",
+      "last_updated": "2026-12-30T12:32:39.894624+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -390,7 +390,7 @@
     {
       "property_id": "prop_06",
       "property_name": "Property 06",
-      "last_updated": "2026-12-30T07:00:34.838122+07:00",
+      "last_updated": "2026-12-30T12:32:39.895559+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -467,31 +467,31 @@
     {
       "property_id": "prop_07",
       "property_name": "Property 07",
-      "last_updated": "2026-12-30T07:00:34.838733+07:00",
-      "total_upcoming_reservations": 0,
-      "next_checkin": null,
+      "last_updated": "2026-12-30T12:32:39.896738+07:00",
+      "total_upcoming_reservations": 1,
+      "next_checkin": "2026-12-30",
       "monthly_data": [
         {
           "year": 2026,
           "month": 12,
           "month_name": "December 2026",
           "total_days": 2,
-          "reserved_days": 0,
+          "reserved_days": 2,
           "blocked_days": 0,
-          "available_days": 2,
-          "occupancy_rate": 0.0,
-          "occupancy_rate_with_blocked": 0.0
+          "available_days": 0,
+          "occupancy_rate": 100.0,
+          "occupancy_rate_with_blocked": 100.0
         },
         {
           "year": 2027,
           "month": 1,
           "month_name": "January 2027",
           "total_days": 31,
-          "reserved_days": 0,
+          "reserved_days": 3,
           "blocked_days": 27,
-          "available_days": 4,
-          "occupancy_rate": 0.0,
-          "occupancy_rate_with_blocked": 87.1
+          "available_days": 1,
+          "occupancy_rate": 9.7,
+          "occupancy_rate_with_blocked": 96.8
         },
         {
           "year": 2027,
@@ -539,12 +539,12 @@
         }
       ],
       "stale": false,
-      "unavailable_ranges_text": "[prop_07] Property 07\n  (нет бронирований по iCal) — только блокировки? Запустите с --include-ical-blocks\n"
+      "unavailable_ranges_text": "[prop_07] Property 07\n  Бронирования (каждое событие отдельно, без склейки):\n  • 30.12.2026 - 04.01.2027 (5 ноч.)\n"
     },
     {
       "property_id": "prop_08",
       "property_name": "Property 08",
-      "last_updated": "2026-12-30T07:00:34.839192+07:00",
+      "last_updated": "2026-12-30T12:32:39.897446+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -621,7 +621,7 @@
     {
       "property_id": "prop_09",
       "property_name": "Property 09",
-      "last_updated": "2026-12-30T07:00:34.839666+07:00",
+      "last_updated": "2026-12-30T12:32:39.898198+07:00",
       "total_upcoming_reservations": 1,
       "next_checkin": null,
       "monthly_data": [
@@ -698,7 +698,7 @@
     {
       "property_id": "prop_10",
       "property_name": "Property 10",
-      "last_updated": "2026-12-30T07:00:34.840127+07:00",
+      "last_updated": "2026-12-30T12:32:39.898910+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -775,7 +775,7 @@
     {
       "property_id": "prop_11",
       "property_name": "Property 11",
-      "last_updated": "2026-12-30T07:00:34.840562+07:00",
+      "last_updated": "2026-12-30T12:32:39.899605+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -852,7 +852,7 @@
     {
       "property_id": "prop_12",
       "property_name": "Property 12",
-      "last_updated": "2026-12-30T07:00:34.840995+07:00",
+      "last_updated": "2026-12-30T12:32:39.900272+07:00",
       "total_upcoming_reservations": 0,
       "next_checkin": null,
       "monthly_data": [
@@ -928,10 +928,10 @@
     }
   ],
   "summary": {
-    "average_occupancy_current_month": 33.3,
-    "average_occupancy_next_month": 14.0,
+    "average_occupancy_current_month": 41.7,
+    "average_occupancy_next_month": 14.8,
     "most_occupied_property": "prop_01",
     "least_occupied_property": "prop_03",
-    "total_reserved_nights_30_days": 57
+    "total_reserved_nights_30_days": 62
   }
 }
